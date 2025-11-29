@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "268932409924",
+    "project_id": "booking-saas-fac0a",
+    "storage_bucket": "booking-saas-fac0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268932409924:android:19addfed22771097286a11",
+        "android_client_info": {
+          "package_name": "dev.vlab.bookingsaas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKJz0zUyZuBNbgGPdm0wHtyUw4pyu-pBg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
